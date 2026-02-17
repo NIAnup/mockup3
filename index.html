@@ -1,0 +1,2270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahto Packers & Movers - We Treat Your Belongings Like Family</title>
+
+    <!-- Schema.org Structured Data for LocalBusiness -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Mahto Packers & Movers",
+        "image": "https://mahtopackersmovers.com/logo.jpg",
+        "description": "Professional packers and movers in Noida offering house shifting, office relocation, vehicle transportation, and storage services.",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Shop No 13, Mukhiya Market, Near Harola, Sector 5",
+            "addressLocality": "Noida",
+            "addressRegion": "Uttar Pradesh",
+            "postalCode": "201301",
+            "addressCountry": "IN"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "28.5355",
+            "longitude": "77.3910"
+        },
+        "url": "https://mahtopackersmovers.com",
+        "telephone": "+919800000000",
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "06:00",
+            "closes": "19:00"
+        },
+        "priceRange": "₹₹",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.5",
+            "reviewCount": "5000"
+        }
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800;900&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        /* ========================================
+           GLOBAL STYLES & RESET
+        ======================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-saffron: #f57c00;
+            --primary-green: #2e7d32;
+            --cream: #fff8e1;
+            --dark-brown: #3e2723;
+            --light-brown: #5d4037;
+            --white: #ffffff;
+            --light-cream: #fffbf0;
+            --grey-text: #6d4c41;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            line-height: 1.7;
+            color: var(--dark-brown);
+            overflow-x: hidden;
+            background: var(--white);
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Nunito', sans-serif;
+            font-weight: 800;
+            line-height: 1.3;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ========================================
+           HEADER
+        ======================================== */
+        .header {
+            background: var(--white);
+            box-shadow: 0 2px 15px rgba(62, 39, 35, 0.08);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            padding: 18px 0;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: 900;
+            font-family: 'Nunito', sans-serif;
+            color: var(--dark-brown);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-icon {
+            width: 55px;
+            height: 55px;
+            background: linear-gradient(135deg, var(--primary-saffron) 0%, #ff8f00 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 26px;
+            box-shadow: 0 4px 15px rgba(245, 124, 0, 0.3);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1;
+        }
+
+        .logo-main {
+            color: var(--primary-saffron);
+        }
+
+        .logo-sub {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--primary-green);
+            letter-spacing: 1px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .nav-menu a {
+            font-weight: 600;
+            color: var(--dark-brown);
+            transition: all 0.3s ease;
+            font-size: 16px;
+            position: relative;
+            padding-bottom: 5px;
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 3px;
+            background: var(--primary-saffron);
+            border-radius: 3px;
+            transition: width 0.3s ease;
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        .header-cta {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .header-phone-btn {
+            background: var(--primary-green);
+            color: var(--white);
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(46, 125, 50, 0.3);
+        }
+
+        .header-phone-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(46, 125, 50, 0.4);
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 28px;
+            color: var(--dark-brown);
+            cursor: pointer;
+        }
+
+        /* ========================================
+           HERO SECTION
+        ======================================== */
+        .hero-section {
+            background: linear-gradient(135deg, rgba(255, 248, 225, 0.92) 0%, rgba(255, 251, 240, 0.88) 100%),
+                        url('https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 160px 0 100px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: -10%;
+            right: -5%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(46, 125, 50, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-content-wrapper {
+            display: grid;
+            grid-template-columns: 1.1fr 1fr;
+            gap: 70px;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content h1 {
+            font-size: 58px;
+            color: var(--dark-brown);
+            margin-bottom: 25px;
+            line-height: 1.2;
+        }
+
+        .hero-content h1 .highlight {
+            color: var(--primary-saffron);
+            position: relative;
+            display: inline-block;
+        }
+
+        .hero-content h1 .highlight::after {
+            content: '';
+            position: absolute;
+            bottom: 5px;
+            left: 0;
+            width: 100%;
+            height: 15px;
+            background: rgba(245, 124, 0, 0.2);
+            border-radius: 5px;
+            z-index: -1;
+        }
+
+        .hero-tagline {
+            font-size: 22px;
+            color: var(--grey-text);
+            margin-bottom: 30px;
+            font-weight: 400;
+            line-height: 1.6;
+        }
+
+        .hero-promise {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 20px;
+            border-left: 5px solid var(--primary-saffron);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            margin-bottom: 35px;
+        }
+
+        .hero-promise h3 {
+            font-size: 20px;
+            color: var(--primary-green);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .hero-promise h3 i {
+            color: var(--primary-saffron);
+        }
+
+        .hero-promise p {
+            font-size: 16px;
+            color: var(--grey-text);
+            line-height: 1.7;
+        }
+
+        .hero-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .hero-feature-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: var(--white);
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .hero-feature-item i {
+            color: var(--primary-saffron);
+            font-size: 22px;
+        }
+
+        .hero-feature-item span {
+            font-weight: 600;
+            color: var(--dark-brown);
+            font-size: 15px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary-hero {
+            background: linear-gradient(135deg, var(--primary-saffron) 0%, #ff8f00 100%);
+            color: var(--white);
+            padding: 18px 40px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 17px;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 20px rgba(245, 124, 0, 0.35);
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary-hero:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(245, 124, 0, 0.45);
+        }
+
+        .btn-secondary-hero {
+            background: var(--white);
+            color: var(--primary-green);
+            padding: 18px 40px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 17px;
+            transition: all 0.3s ease;
+            border: 3px solid var(--primary-green);
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .btn-secondary-hero:hover {
+            background: var(--primary-green);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        .hero-image-wrapper {
+            position: relative;
+        }
+
+        .hero-image-placeholder {
+            width: 100%;
+            height: 500px;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--light-cream) 100%);
+            border-radius: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 100px;
+            color: rgba(245, 124, 0, 0.15);
+            border: 3px solid rgba(245, 124, 0, 0.1);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .hero-image-placeholder::before {
+            content: 'Happy Family in New Home';
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 16px;
+            color: var(--grey-text);
+            background: var(--white);
+            padding: 12px 25px;
+            border-radius: 50px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .hero-badge {
+            position: absolute;
+            background: var(--white);
+            padding: 20px 25px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            animation: float-smooth 4s ease-in-out infinite;
+        }
+
+        @keyframes float-smooth {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        .hero-badge.badge-1 {
+            top: 15%;
+            right: -5%;
+            animation-delay: 0s;
+        }
+
+        .hero-badge.badge-2 {
+            bottom: 20%;
+            left: -8%;
+            animation-delay: 0.5s;
+        }
+
+        .hero-badge h4 {
+            font-size: 32px;
+            color: var(--primary-saffron);
+            margin-bottom: 5px;
+        }
+
+        .hero-badge p {
+            font-size: 14px;
+            color: var(--grey-text);
+            font-weight: 600;
+        }
+
+        /* ========================================
+           TRUST BADGES
+        ======================================== */
+        .trust-section {
+            background: var(--white);
+            padding: 60px 0;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+            margin-top: -30px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .trust-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 30px;
+            text-align: center;
+        }
+
+        .trust-item {
+            padding: 25px 15px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .trust-item:hover {
+            background: var(--light-cream);
+            transform: translateY(-5px);
+        }
+
+        .trust-icon {
+            width: 75px;
+            height: 75px;
+            background: linear-gradient(135deg, var(--primary-saffron) 0%, #ff8f00 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 18px;
+            font-size: 32px;
+            color: var(--white);
+            box-shadow: 0 6px 20px rgba(245, 124, 0, 0.3);
+        }
+
+        .trust-number {
+            font-size: 34px;
+            font-weight: 900;
+            color: var(--primary-green);
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .trust-label {
+            font-size: 15px;
+            color: var(--grey-text);
+            font-weight: 600;
+        }
+
+        /* ========================================
+           SERVICES SECTION
+        ======================================== */
+        .services-section {
+            background: var(--light-cream);
+            padding: 100px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 70px;
+        }
+
+        .section-badge {
+            background: var(--primary-saffron);
+            color: var(--white);
+            padding: 10px 28px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            display: inline-block;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(245, 124, 0, 0.3);
+        }
+
+        .section-title {
+            font-size: 50px;
+            color: var(--dark-brown);
+            margin-bottom: 20px;
+        }
+
+        .section-description {
+            font-size: 20px;
+            color: var(--grey-text);
+            max-width: 750px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--white);
+            border-radius: 25px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.4s ease;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(245, 124, 0, 0.2);
+        }
+
+        .service-icon {
+            width: 85px;
+            height: 85px;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--light-cream) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 38px;
+            color: var(--primary-saffron);
+            transition: all 0.4s ease;
+        }
+
+        .service-card:hover .service-icon {
+            background: linear-gradient(135deg, var(--primary-saffron) 0%, #ff8f00 100%);
+            color: var(--white);
+            transform: scale(1.15);
+        }
+
+        .service-card h3 {
+            font-size: 21px;
+            color: var(--dark-brown);
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            color: var(--grey-text);
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        /* ========================================
+           HOW IT WORKS
+        ======================================== */
+        .how-it-works-section {
+            background: var(--white);
+            padding: 100px 0;
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .step-card {
+            text-align: center;
+            position: relative;
+            padding: 40px 25px;
+            background: var(--light-cream);
+            border-radius: 25px;
+            transition: all 0.4s ease;
+        }
+
+        .step-card:hover {
+            background: var(--white);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+            transform: translateY(-10px);
+        }
+
+        .step-card::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            right: -20px;
+            transform: translateY(-50%);
+            width: 0;
+            height: 0;
+            border-left: 15px solid var(--primary-saffron);
+            border-top: 10px solid transparent;
+            border-bottom: 10px solid transparent;
+            opacity: 0.4;
+        }
+
+        .step-card:last-child::after {
+            display: none;
+        }
+
+        .step-number {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, var(--primary-green) 0%, #388e3c 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 44px;
+            font-weight: 900;
+            color: var(--white);
+            box-shadow: 0 8px 25px rgba(46, 125, 50, 0.35);
+            border: 5px solid var(--white);
+        }
+
+        .step-icon {
+            font-size: 30px;
+            color: var(--primary-saffron);
+            margin-bottom: 20px;
+        }
+
+        .step-card h3 {
+            font-size: 23px;
+            color: var(--dark-brown);
+            margin-bottom: 15px;
+        }
+
+        .step-card p {
+            color: var(--grey-text);
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        /* ========================================
+           WHY CHOOSE US
+        ======================================== */
+        .why-choose-section {
+            background: var(--light-cream);
+            padding: 100px 0;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 35px;
+            margin-top: 60px;
+        }
+
+        .why-card {
+            background: var(--white);
+            padding: 45px 35px;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s ease;
+            border-top: 5px solid var(--primary-saffron);
+        }
+
+        .why-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+        }
+
+        .why-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-saffron) 0%, #ff8f00 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            color: var(--white);
+            margin-bottom: 25px;
+            box-shadow: 0 8px 25px rgba(245, 124, 0, 0.3);
+        }
+
+        .why-card h3 {
+            font-size: 24px;
+            color: var(--dark-brown);
+            margin-bottom: 15px;
+        }
+
+        .why-card p {
+            color: var(--grey-text);
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        /* ========================================
+           TESTIMONIALS
+        ======================================== */
+        .testimonials-section {
+            background: var(--white);
+            padding: 100px 0;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 35px;
+            margin-top: 60px;
+        }
+
+        .testimonial-card {
+            background: var(--light-cream);
+            padding: 50px 45px;
+            border-radius: 30px;
+            position: relative;
+            transition: all 0.4s ease;
+            border-left: 6px solid var(--primary-saffron);
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+        }
+
+        .testimonial-quote {
+            font-size: 70px;
+            color: var(--primary-saffron);
+            opacity: 0.2;
+            line-height: 1;
+            margin-bottom: 20px;
+        }
+
+        .testimonial-stars {
+            color: #ff9800;
+            font-size: 22px;
+            margin-bottom: 25px;
+        }
+
+        .testimonial-text {
+            font-size: 18px;
+            line-height: 1.9;
+            color: var(--grey-text);
+            margin-bottom: 35px;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .testimonial-avatar {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary-green) 0%, #388e3c 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 28px;
+            font-weight: 800;
+            box-shadow: 0 6px 20px rgba(46, 125, 50, 0.3);
+        }
+
+        .testimonial-author-info h4 {
+            font-size: 20px;
+            color: var(--dark-brown);
+            margin-bottom: 6px;
+        }
+
+        .testimonial-author-info p {
+            font-size: 15px;
+            color: var(--grey-text);
+        }
+
+        .testimonial-verified {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--primary-green);
+            color: var(--white);
+            padding: 5px 12px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 700;
+            margin-top: 8px;
+        }
+
+        /* ========================================
+           SERVICE AREA
+        ======================================== */
+        .service-area-section {
+            background: linear-gradient(135deg, var(--primary-green) 0%, #388e3c 100%);
+            padding: 100px 0;
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-area-section::before {
+            content: '';
+            position: absolute;
+            top: -30%;
+            right: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .service-area-section .section-badge {
+            background: var(--primary-saffron);
+        }
+
+        .service-area-section .section-title {
+            color: var(--white);
+        }
+
+        .service-area-section .section-description {
+            color: rgba(255, 255, 255, 0.85);
+        }
+
+        .service-area-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            margin-top: 60px;
+        }
+
+        .service-area-map {
+            width: 100%;
+            height: 500px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 90px;
+            color: rgba(0, 0, 0, 0.1);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .service-locations {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .location-item {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 22px;
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            transition: all 0.3s ease;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .location-item:hover {
+            background: var(--white);
+            color: var(--primary-green);
+            transform: translateX(8px);
+        }
+
+        .location-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--primary-saffron);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            flex-shrink: 0;
+        }
+
+        .location-item span {
+            font-weight: 700;
+            font-size: 16px;
+        }
+
+        /* ========================================
+           QUOTE FORM
+        ======================================== */
+        .quote-section {
+            background: var(--light-cream);
+            padding: 100px 0;
+        }
+
+        .quote-form-card {
+            background: var(--white);
+            border-radius: 30px;
+            padding: 60px;
+            margin-top: 50px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            border: 3px solid var(--cream);
+        }
+
+        .quote-form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .quote-form-grid .form-group.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 700;
+            color: var(--dark-brown);
+            font-size: 15px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 16px 22px;
+            border: 3px solid var(--cream);
+            border-radius: 18px;
+            font-size: 16px;
+            font-family: 'Source Sans Pro', sans-serif;
+            transition: all 0.3s ease;
+            background: var(--light-cream);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-saffron);
+            background: var(--white);
+            box-shadow: 0 0 0 4px rgba(245, 124, 0, 0.1);
+        }
+
+        .form-submit-btn {
+            width: 100%;
+            padding: 20px;
+            background: linear-gradient(135deg, var(--primary-saffron) 0%, #ff8f00 100%);
+            color: var(--white);
+            border: none;
+            border-radius: 18px;
+            font-size: 18px;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Nunito', sans-serif;
+            box-shadow: 0 8px 25px rgba(245, 124, 0, 0.35);
+        }
+
+        .form-submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(245, 124, 0, 0.45);
+        }
+
+        /* ========================================
+           FAQ
+        ======================================== */
+        .faq-section {
+            background: var(--white);
+            padding: 100px 0;
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+            margin-top: 60px;
+        }
+
+        .faq-item {
+            background: var(--light-cream);
+            border-radius: 20px;
+            margin-bottom: 20px;
+            overflow: hidden;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+            border: 3px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            border-color: var(--primary-saffron);
+        }
+
+        .faq-question {
+            padding: 28px 35px;
+            font-size: 19px;
+            font-weight: 800;
+            color: var(--dark-brown);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: var(--cream);
+        }
+
+        .faq-question i {
+            width: 45px;
+            height: 45px;
+            background: var(--primary-saffron);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s ease;
+            flex-shrink: 0;
+            font-size: 20px;
+        }
+
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+            background: var(--primary-green);
+        }
+
+        .faq-answer {
+            padding: 0 35px;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            padding: 0 35px 28px;
+            max-height: 500px;
+        }
+
+        .faq-answer p {
+            color: var(--grey-text);
+            line-height: 1.9;
+            font-size: 17px;
+        }
+
+        /* ========================================
+           FOOTER
+        ======================================== */
+        .footer {
+            background: var(--dark-brown);
+            color: rgba(255, 255, 255, 0.8);
+            padding: 90px 0 0;
+        }
+
+        .footer-main {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: 60px;
+            padding-bottom: 60px;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-about .logo {
+            color: var(--white);
+            margin-bottom: 25px;
+            display: block;
+        }
+
+        .footer-about p {
+            font-size: 16px;
+            line-height: 1.9;
+            margin-bottom: 30px;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 15px;
+        }
+
+        .footer-social a {
+            width: 52px;
+            height: 52px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            transition: all 0.3s ease;
+            font-size: 20px;
+        }
+
+        .footer-social a:hover {
+            background: var(--primary-saffron);
+            transform: translateY(-5px);
+        }
+
+        .footer-section h3 {
+            color: var(--white);
+            font-size: 22px;
+            margin-bottom: 30px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 15px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            transition: all 0.3s ease;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-saffron);
+            transform: translateX(8px);
+        }
+
+        .footer-contact-item {
+            display: flex;
+            gap: 18px;
+            margin-bottom: 25px;
+            align-items: flex-start;
+        }
+
+        .footer-contact-item i {
+            color: var(--primary-saffron);
+            font-size: 22px;
+            margin-top: 3px;
+        }
+
+        .footer-contact-item div h4 {
+            color: var(--white);
+            font-size: 17px;
+            margin-bottom: 6px;
+        }
+
+        .footer-contact-item div p {
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .footer-bottom {
+            padding: 35px 0;
+            text-align: center;
+            font-size: 15px;
+        }
+
+        .footer-bottom p {
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        /* ========================================
+           WHATSAPP FLOAT
+        ======================================== */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 70px;
+            height: 70px;
+            background: #25d366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            color: var(--white);
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.5);
+            z-index: 999;
+            transition: all 0.3s ease;
+            animation: whatsapp-float 3s ease-in-out infinite;
+        }
+
+        @keyframes whatsapp-float {
+            0%, 100% {
+                box-shadow: 0 10px 30px rgba(37, 211, 102, 0.5);
+                transform: translateY(0) scale(1);
+            }
+            50% {
+                box-shadow: 0 15px 40px rgba(37, 211, 102, 0.6);
+                transform: translateY(-8px) scale(1.05);
+            }
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.15);
+            box-shadow: 0 15px 45px rgba(37, 211, 102, 0.6);
+        }
+
+        /* ========================================
+           RESPONSIVE
+        ======================================== */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+
+            .mobile-menu-toggle {
+                display: block;
+            }
+
+            .header-cta {
+                display: none;
+            }
+
+            .hero-section {
+                padding: 140px 0 80px;
+            }
+
+            .hero-content-wrapper {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+
+            .hero-content h1 {
+                font-size: 40px;
+            }
+
+            .hero-tagline {
+                font-size: 19px;
+            }
+
+            .hero-features {
+                grid-template-columns: 1fr;
+            }
+
+            .trust-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 25px;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .steps-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .step-card::after {
+                display: none;
+            }
+
+            .why-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-area-content {
+                grid-template-columns: 1fr;
+            }
+
+            .service-locations {
+                grid-template-columns: 1fr;
+            }
+
+            .quote-form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-main {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+
+            .section-title {
+                font-size: 38px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-content h1 {
+                font-size: 32px;
+            }
+
+            .hero-tagline {
+                font-size: 17px;
+            }
+
+            .trust-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .btn-primary-hero,
+            .btn-secondary-hero {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .whatsapp-float {
+                bottom: 20px;
+                right: 20px;
+                width: 60px;
+                height: 60px;
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- WordPress: wp_head() -->
+
+    <!-- ========================================
+         HEADER
+    ======================================== -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="/" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <div class="logo-text">
+                        <div class="logo-main">Mahto Packers</div>
+                        <div class="logo-sub">TRUSTED SINCE 2013</div>
+                    </div>
+                </a>
+
+                <!-- WordPress: wp_nav_menu() -->
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#testimonials">Reviews</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="header-cta">
+                    <a href="tel:+919800000000" class="header-phone-btn">
+                        <i class="fas fa-phone"></i>
+                        +91 98XXXXXXXX
+                    </a>
+                </div>
+
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========================================
+         HERO
+    ======================================== -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="hero-content-wrapper">
+                <div class="hero-content" data-aos="fade-right">
+                    <h1>
+                        We Treat Your Belongings <span class="highlight">Like Family</span>
+                    </h1>
+                    <p class="hero-tagline">
+                        Moving to a new home? Let us handle it with the care and attention your precious belongings deserve. Your stress-free move starts here.
+                    </p>
+
+                    <div class="hero-promise">
+                        <h3><i class="fas fa-heart"></i> Our Promise to You</h3>
+                        <p>Every item packed with care. Every box handled with respect. Every delivery made with a smile. Because your memories matter to us.</p>
+                    </div>
+
+                    <div class="hero-features">
+                        <div class="hero-feature-item">
+                            <i class="fas fa-shield-heart"></i>
+                            <span>100% Safe & Insured</span>
+                        </div>
+                        <div class="hero-feature-item">
+                            <i class="fas fa-handshake"></i>
+                            <span>Trusted by 5000+ Families</span>
+                        </div>
+                        <div class="hero-feature-item">
+                            <i class="fas fa-award"></i>
+                            <span>10+ Years Experience</span>
+                        </div>
+                        <div class="hero-feature-item">
+                            <i class="fas fa-headset"></i>
+                            <span>24/7 Support</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-buttons">
+                        <a href="tel:+919800000000" class="btn-primary-hero">
+                            <i class="fas fa-phone-volume"></i>
+                            Call: +91 98XXXXXXXX
+                        </a>
+                        <a href="#quote" class="btn-secondary-hero">
+                            <i class="fas fa-file-invoice"></i>
+                            Get Free Quote
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper" data-aos="fade-left">
+                    <div class="hero-image-placeholder">
+                        <i class="fas fa-house-user"></i>
+                    </div>
+                    <div class="hero-badge badge-1">
+                        <h4>5000+</h4>
+                        <p>Happy Families</p>
+                    </div>
+                    <div class="hero-badge badge-2">
+                        <h4>4.5★</h4>
+                        <p>Rating</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         TRUST BADGES
+    ======================================== -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="trust-icon">
+                        <i class="fas fa-people-carry-box"></i>
+                    </div>
+                    <span class="trust-number" data-count="5000">5000+</span>
+                    <span class="trust-label">Happy Relocations</span>
+                </div>
+                <div class="trust-item" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="trust-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <span class="trust-number">4.5★</span>
+                    <span class="trust-label">Customer Rating</span>
+                </div>
+                <div class="trust-item" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="trust-icon">
+                        <i class="fas fa-calendar-week"></i>
+                    </div>
+                    <span class="trust-number">7 Days</span>
+                    <span class="trust-label">Open Every Week</span>
+                </div>
+                <div class="trust-item" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="trust-icon">
+                        <i class="fas fa-shield-check"></i>
+                    </div>
+                    <span class="trust-number">100%</span>
+                    <span class="trust-label">Insured Moves</span>
+                </div>
+                <div class="trust-item" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="trust-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <span class="trust-number">Free</span>
+                    <span class="trust-label">Quotes & Survey</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SERVICES
+    ======================================== -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-badge">Our Services</div>
+                <h2 class="section-title">How We Can Help You</h2>
+                <p class="section-description">
+                    From packing your first box to settling into your new home, we're with you every step of the way.
+                </p>
+            </div>
+
+            <!-- WordPress: Custom Post Type Loop for Services -->
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="service-icon">
+                        <i class="fas fa-house-circle-check"></i>
+                    </div>
+                    <h3>House Shifting</h3>
+                    <p>Complete household relocation with professional care for all your belongings and furniture.</p>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-building-user"></i>
+                    </div>
+                    <h3>Office Relocation</h3>
+                    <p>Efficient commercial moving with minimal disruption to your business operations.</p>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Vehicle Transport</h3>
+                    <p>Safe and secure car & bike transportation with full insurance coverage.</p>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-warehouse"></i>
+                    </div>
+                    <h3>Storage Solutions</h3>
+                    <p>Secure 24/7 monitored warehouses for short and long-term storage needs.</p>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="service-icon">
+                        <i class="fas fa-box-taped"></i>
+                    </div>
+                    <h3>Expert Packing</h3>
+                    <h3>Premium packing services using high-quality materials for fragile protection.</p>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-dolly"></i>
+                    </div>
+                    <h3>Loading Services</h3>
+                    <p>Professional loading and unloading with trained staff and modern equipment.</p>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>Industrial Moving</h3>
+                    <p>Specialized factory and heavy machinery relocation with technical expertise.</p>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-plane-departure"></i>
+                    </div>
+                    <h3>International Move</h3>
+                    <p>Hassle-free global relocation with complete customs and documentation support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         HOW IT WORKS
+    ======================================== -->
+    <section id="process" class="how-it-works-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-badge">Simple Process</div>
+                <h2 class="section-title">Your Move in 4 Easy Steps</h2>
+                <p class="section-description">
+                    We've simplified the moving process so you can focus on what matters - your family and new beginnings.
+                </p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-phone-volume"></i>
+                    </div>
+                    <h3>Book & Schedule</h3>
+                    <p>Call us or fill the form. Get instant quote and choose your preferred moving date.</p>
+                </div>
+
+                <div class="step-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-house-laptop"></i>
+                    </div>
+                    <h3>Free Survey</h3>
+                    <p>Our team visits your home, assesses items, and creates a personalized moving plan.</p>
+                </div>
+
+                <div class="step-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-truck-ramp-box"></i>
+                    </div>
+                    <h3>Pack & Move</h3>
+                    <p>Expert packing, careful loading, and safe GPS-tracked transportation of goods.</p>
+                </div>
+
+                <div class="step-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">
+                        <i class="fas fa-house-heart"></i>
+                    </div>
+                    <h3>Settle In</h3>
+                    <p>Timely delivery, safe unloading, and optional unpacking to help you settle in.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         WHY CHOOSE US
+    ======================================== -->
+    <section id="about" class="why-choose-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-badge">Why Choose Us</div>
+                <h2 class="section-title">What Makes Us Special</h2>
+                <p class="section-description">
+                    We're not just movers. We're caretakers of your memories, guardians of your treasures, and partners in your new journey.
+                </p>
+            </div>
+
+            <div class="why-grid">
+                <div class="why-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="why-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3>Trusted Professionals</h3>
+                    <p>Our team is trained, verified, and background-checked. We treat every home like our own and every customer like family.</p>
+                </div>
+
+                <div class="why-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="why-icon">
+                        <i class="fas fa-heart-pulse"></i>
+                    </div>
+                    <h3>Care & Compassion</h3>
+                    <p>We understand moving is emotional. That's why we handle your belongings with extra care and empathy at every step.</p>
+                </div>
+
+                <div class="why-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="why-icon">
+                        <i class="fas fa-indian-rupee-sign"></i>
+                    </div>
+                    <h3>Honest Pricing</h3>
+                    <p>Transparent quotes with no hidden fees. What we promise is what you pay. Your trust is our biggest asset.</p>
+                </div>
+
+                <div class="why-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="why-icon">
+                        <i class="fas fa-clock-rotate-left"></i>
+                    </div>
+                    <h3>10+ Years Experience</h3>
+                    <p>A decade of helping families move safely. We've perfected the art of relocation through thousands of successful moves.</p>
+                </div>
+
+                <div class="why-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="why-icon">
+                        <i class="fas fa-location-crosshairs"></i>
+                    </div>
+                    <h3>GPS Tracking</h3>
+                    <p>Track your shipment in real-time. Know exactly where your belongings are at every moment during transit.</p>
+                </div>
+
+                <div class="why-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="why-icon">
+                        <i class="fas fa-hands-holding-circle"></i>
+                    </div>
+                    <h3>Customer First</h3>
+                    <p>24/7 support, flexible scheduling, and personalized service. Your satisfaction is our only goal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         TESTIMONIALS
+    ======================================== -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-badge">Testimonials</div>
+                <h2 class="section-title">Stories from Our Family</h2>
+                <p class="section-description">
+                    Real families, real experiences. Hear from people who trusted us with their precious belongings.
+                </p>
+            </div>
+
+            <!-- WordPress: Custom Post Type Loop for Testimonials -->
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Moving with a 6-month-old baby was stressful, but Mahto Packers made it so easy! They handled everything with such care and patience. Even helped us unpack! Truly felt like family helping us move."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">AP</div>
+                        <div class="testimonial-author-info">
+                            <h4>Anjali Patel</h4>
+                            <p>Noida to Gurgaon</p>
+                            <span class="testimonial-verified"><i class="fas fa-circle-check"></i> Verified Customer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "After a bad experience with another company, I was worried. But Mahto team restored my faith! Professional, courteous, and so careful with my grandmother's antique furniture. Thank you for treating our memories with respect."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">RS</div>
+                        <div class="testimonial-author-info">
+                            <h4>Ramesh Sharma</h4>
+                            <p>Delhi to Bangalore</p>
+                            <span class="testimonial-verified"><i class="fas fa-circle-check"></i> Verified Customer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Best decision we made! They packed 3BHK in one day, moved it safely to Pune, and even helped arrange furniture in our new home. The team leader called us daily with updates. Highly recommend for family relocations!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">SK</div>
+                        <div class="testimonial-author-info">
+                            <h4>Sonal Khanna</h4>
+                            <p>Noida to Pune</p>
+                            <span class="testimonial-verified"><i class="fas fa-circle-check"></i> Verified Customer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Transparent pricing, no hidden charges, and excellent service. They stored our goods for 2 months while we found a new house. Everything was returned in perfect condition. Trustworthy and reliable!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">DV</div>
+                        <div class="testimonial-author-info">
+                            <h4>Deepak Verma</h4>
+                            <p>Storage Service</p>
+                            <span class="testimonial-verified"><i class="fas fa-circle-check"></i> Verified Customer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SERVICE AREA
+    ======================================== -->
+    <section id="service-area" class="service-area-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-badge">Coverage Area</div>
+                <h2 class="section-title">Where We Serve</h2>
+                <p class="section-description">
+                    From your neighborhood in Noida to anywhere across India and the world.
+                </p>
+            </div>
+
+            <div class="service-area-content">
+                <div class="service-area-map" data-aos="fade-right">
+                    <!-- Google Maps Embed Placeholder -->
+                    <i class="fas fa-map-location"></i>
+                </div>
+
+                <div data-aos="fade-left">
+                    <div class="service-locations">
+                        <div class="location-item">
+                            <div class="location-icon">
+                                <i class="fas fa-location-dot"></i>
+                            </div>
+                            <span>Noida (All Sectors)</span>
+                        </div>
+                        <div class="location-item">
+                            <div class="location-icon">
+                                <i class="fas fa-location-dot"></i>
+                            </div>
+                            <span>Greater Noida</span>
+                        </div>
+                        <div class="location-item">
+                            <div class="location-icon">
+                                <i class="fas fa-location-dot"></i>
+                            </div>
+                            <span>Delhi NCR</span>
+                        </div>
+                        <div class="location-item">
+                            <div class="location-icon">
+                                <i class="fas fa-location-dot"></i>
+                            </div>
+                            <span>Gurgaon</span>
+                        </div>
+                        <div class="location-item">
+                            <div class="location-icon">
+                                <i class="fas fa-location-dot"></i>
+                            </div>
+                            <span>Ghaziabad</span>
+                        </div>
+                        <div class="location-item">
+                            <div class="location-icon">
+                                <i class="fas fa-location-dot"></i>
+                            </div>
+                            <span>Faridabad</span>
+                        </div>
+                        <div class="location-item">
+                            <div class="location-icon">
+                                <i class="fas fa-location-dot"></i>
+                            </div>
+                            <span>All Major Indian Cities</span>
+                        </div>
+                        <div class="location-item">
+                            <div class="location-icon">
+                                <i class="fas fa-location-dot"></i>
+                            </div>
+                            <span>International Locations</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         QUOTE FORM
+    ======================================== -->
+    <section id="quote" class="quote-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-badge">Get Started</div>
+                <h2 class="section-title">Request Your Free Quote</h2>
+                <p class="section-description">
+                    Tell us about your move and we'll provide a detailed, transparent quote within 30 minutes. No obligations!
+                </p>
+            </div>
+
+            <div class="quote-form-card" data-aos="fade-up" data-aos-delay="200">
+                <!-- WordPress: Contact Form 7 or WPForms integration -->
+                <form action="#" method="post">
+                    <div class="quote-form-grid">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Full Name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+91 98XXXXXXXX">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="move-type">Type of Move *</label>
+                            <select id="move-type" name="move-type" required>
+                                <option value="">Select Type</option>
+                                <option value="house-local">House Shifting (Local)</option>
+                                <option value="house-intercity">House Shifting (Intercity)</option>
+                                <option value="office">Office Relocation</option>
+                                <option value="car">Vehicle - Car</option>
+                                <option value="bike">Vehicle - Bike</option>
+                                <option value="storage">Storage & Warehousing</option>
+                                <option value="packing">Packing Only</option>
+                                <option value="industrial">Industrial Equipment</option>
+                                <option value="international">International Move</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="from-city">Moving From *</label>
+                            <input type="text" id="from-city" name="from-city" required placeholder="Current City/Location">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="to-city">Moving To *</label>
+                            <input type="text" id="to-city" name="to-city" required placeholder="Destination City">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="move-date">Preferred Date *</label>
+                            <input type="date" id="move-date" name="move-date" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="property-size">Property Size</label>
+                            <select id="property-size" name="property-size">
+                                <option value="">Select Size</option>
+                                <option value="1bhk">1 BHK</option>
+                                <option value="2bhk">2 BHK</option>
+                                <option value="3bhk">3 BHK</option>
+                                <option value="4bhk">4+ BHK</option>
+                                <option value="villa">Villa/Bungalow</option>
+                                <option value="office">Office</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="message">Special Requirements</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us about fragile items, special handling needs, or any questions you have..."></textarea>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <button type="submit" class="form-submit-btn">
+                                Get Your Free Quote <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FAQ
+    ======================================== -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-badge">FAQ</div>
+                <h2 class="section-title">Common Questions</h2>
+                <p class="section-description">
+                    We're here to answer all your questions and ease your concerns about moving.
+                </p>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="0">
+                    <div class="faq-question">
+                        <span>How much does it cost to hire packers and movers in Noida?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Costs depend on distance, volume, and services needed. Local 1BHK moves typically cost ₹4,000-₹8,000, while 3BHK moves range from ₹10,000-₹20,000. Intercity and international moves are priced differently. We provide free, detailed quotes with no hidden charges. Contact us for a personalized estimate!</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faq-question">
+                        <span>Are my belongings insured during the move?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We offer comprehensive insurance coverage for all your belongings. Our policy covers damages, loss, or theft during packing, transit, and delivery. Coverage can be customized based on the value of your items. We strongly recommend insurance for complete peace of mind during your move.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faq-question">
+                        <span>How far in advance should I book your services?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We recommend booking 3-7 days ahead for local moves and 7-15 days for long-distance relocations. Early booking ensures better planning and availability. However, we understand emergencies happen! We also handle last-minute bookings based on our schedule. Contact us to check availability for your preferred dates.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faq-question">
+                        <span>What items cannot be transported?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>For safety and legal reasons, we cannot transport: flammable materials, explosives, gases, corrosive substances, toxic items, perishable foods, live pets, plants (long distance), and valuable documents like passports (please carry personally). If you have special items, please inform us during the quotation so we can advise properly.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="faq-question">
+                        <span>Can I track my shipment during the move?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! All our vehicles are GPS-enabled for real-time tracking. Once your items are loaded and dispatched, we'll share a tracking link and provide regular updates via call/WhatsApp. You can also contact our 24/7 customer support anytime to check the current location and status of your shipment.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="500">
+                    <div class="faq-question">
+                        <span>Do you provide unpacking services?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We offer complete unpacking and arrangement services as part of our full-service package. Our team will carefully unpack all items, place them as per your instructions, and remove all packing materials from your new home. This optional service makes your move truly stress-free. Just let us know your preferences!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         FOOTER
+    ======================================== -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-about">
+                    <a href="/" class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <div class="logo-text">
+                            <div class="logo-main">Mahto Packers</div>
+                            <div class="logo-sub">TRUSTED SINCE 2013</div>
+                        </div>
+                    </a>
+                    <p>
+                        Your trusted family moving partner in Noida. We treat your belongings with the care and respect they deserve. With 5000+ successful relocations and 10+ years of experience, we're committed to making your move stress-free.
+                    </p>
+                    <div class="footer-social">
+                        <a href="https://instagram.com/mahtopackers" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://facebook.com/mahtopackers" target="_blank" aria-label="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://twitter.com/mahtopackers" target="_blank" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://linkedin.com/company/mahtopackers" target="_blank" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://wa.me/919800000000" target="_blank" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> House Shifting</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Office Relocation</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Vehicle Transport</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Storage Solutions</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> International Moving</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="#process"><i class="fas fa-chevron-right"></i> How It Works</a></li>
+                        <li><a href="#testimonials"><i class="fas fa-chevron-right"></i> Customer Reviews</a></li>
+                        <li><a href="#faq"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                        <li><a href="#quote"><i class="fas fa-chevron-right"></i> Get Quote</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+91 98XXXXXXXX</p>
+                        </div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>info@mahtopackersmovers.com</p>
+                        </div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>Shop No 13, Mukhiya Market, Near Harola, Sector 5, Noida, UP 201301</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mahto Packers & Movers. All Rights Reserved. | Made with care for your peace of mind.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================
+         WHATSAPP FLOAT
+    ======================================== -->
+    <a href="https://wa.me/919800000000?text=Hi%2C%20I%20need%20help%20with%20relocation" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        // FAQ Accordion
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                faqItems.forEach(otherItem => {
+                    if (otherItem !== item) {
+                        otherItem.classList.remove('active');
+                    }
+                });
+                item.classList.toggle('active');
+            });
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 100;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Counter animation
+        const counters = document.querySelectorAll('.trust-number[data-count]');
+        const observerOptions = {
+            threshold: 0.5
+        };
+
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counter = entry.target;
+                    const target = parseInt(counter.getAttribute('data-count'));
+                    const duration = 2000;
+                    const increment = target / (duration / 16);
+                    let current = 0;
+
+                    const updateCounter = () => {
+                        current += increment;
+                        if (current < target) {
+                            counter.textContent = Math.floor(current) + '+';
+                            requestAnimationFrame(updateCounter);
+                        } else {
+                            counter.textContent = target + '+';
+                        }
+                    };
+
+                    updateCounter();
+                    counterObserver.unobserve(counter);
+                }
+            });
+        }, observerOptions);
+
+        counters.forEach(counter => counterObserver.observe(counter));
+    </script>
+
+    <!-- WordPress: wp_footer() -->
+</body>
+</html>
